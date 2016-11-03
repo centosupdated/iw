@@ -1,12 +1,12 @@
 Name:           iw
-Version:        3.10
-Release:        6%{?dist}
+Version:        4.3
+Release:        1%{?dist}
 Summary:        A nl80211 based wireless configuration tool
 
 Group:          System Environment/Base
 License:        ISC
 URL:            http://www.linuxwireless.org/en/users/Documentation/iw
-Source0:        http://www.kernel.org/pub/software/network/iw/iw-%{version}.tar.bz2
+Source0:        http://www.kernel.org/pub/software/network/iw/iw-%{version}.tar.xz
 BuildRoot:      %{_tmppath}/%{name}-%{version}-%{release}-root-%(%{__id_u} -n)
 
 BuildRequires:  kernel-headers >= 2.6.24 
@@ -44,6 +44,9 @@ rm -rf $RPM_BUILD_ROOT
 %doc COPYING
 
 %changelog
+* Tue Apr  5 2016 John W. Linville <linville@redhat.com> - 4.3-1
+- Update to 4.3
+
 * Wed Jul 30 2014 John W. Linville <linville@redhat.com> - 3.10-6
 - Minor spec file change to make the build more reliable
 
